@@ -1,0 +1,4 @@
+# Store text files with LF line endings in the repo and check them out with
+# the line endings of each student's system (CRLF on Windows, LF on macOS/Linux).
+# This avoids whole files showing up as changed after a pull on another system.
+* text=auto

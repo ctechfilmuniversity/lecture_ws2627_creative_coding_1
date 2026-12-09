@@ -1,0 +1,4 @@
+/* style.css names Source Sans Pro, Playfair Display and Ubuntu Mono, but this file never loaded them,
+   so the slides have always used the browser's fallback fonts (Times-style serif).
+   To switch to the intended fonts, remove the comment around the next line (needs internet). */
+/* @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,400&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400&display=swap"); */

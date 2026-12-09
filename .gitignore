@@ -1,0 +1,41 @@
+# Files that operating systems and tools create on their own.
+# They should never be committed: they cause pointless changes and merge
+# conflicts between students on macOS, Windows and Linux.
+
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+__MACOSX/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Office and editor lock and backup files
+~$*
+*.swp
+*~
+
+# Node.js / npm
+node_modules/
+npm-debug.log*
+yarn-error.log*
+*.log
+
+# Build output and caches (Vite, Parcel etc.), rebuilt from your source
+dist/
+.vite/
+.parcel-cache/
+.cache/
+
+# Secrets: never commit API keys or passwords
+.env
+.env.*
