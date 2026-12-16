@@ -1,21 +1,19 @@
-# Creative Coding I - p5.js Examples
+# Creative Coding I - Examples
 
-This folder contains hands-on p5.js examples that accompany Sessions 02 (Instruction) and 03 (Space) of the Creative Coding I course.
+This folder contains hands-on p5.js and three.js examples that accompany Sessions 02 (Instruction), 03 (Space) and 04 (Asynchronism) of the Creative Coding I course.
 
 ## How to Run These Examples
 
-### p5.js Examples (01-18)
+### p5.js Examples (01-13, 15-18) and 21_threejs_grid
 
-**Option 1: Using a Local Server (Recommended)**
+Run them with a local server:
 
 1. Open the `05_examples` folder in Visual Studio Code
 2. Install the "Live Server" extension if you haven't already
 3. Click "Go Live" in the bottom right corner
 4. Navigate to any example folder and open `index.html`
 
-**Option 2: Direct File Opening**
-
-For these simple examples, you can also just double-click the `index.html` file in any folder to open it directly in your browser. This works because we're loading p5.js from a CDN.
+Don't double-click `index.html`. The browser then opens it via `file://`, where loading images, fonts or data fails, and `21_threejs_grid` does not run at all (modules need a server). The browser's address bar should show `localhost:...`, not `file://...`.
 
 ### three.js Examples (14, 19, 20)
 
@@ -115,7 +113,7 @@ The grid and checkerboard in 3D. No Node.js needed, run it with Live Server.
 
 ---
 
-## Session 06: Higher Order Functions & Advanced three.js
+## Session 04: Asynchronism - Examples
 
 These examples cover advanced JavaScript concepts and three.js features:
 
@@ -164,6 +162,8 @@ For beginners, work through the examples in order:
        ↓
 11_3d_basics → 12_geometric_scene → 13_debugging_basics
        ↓
+21_threejs_grid (Live Server, no npm)
+       ↓
 14_threejs_basics (requires npm setup)
        ↓
 15_callbacks → 16_higher_order_functions → 17_arrow_functions
@@ -179,7 +179,7 @@ For beginners, work through the examples in order:
 2. **Modify values** - Change numbers and see what happens
 3. **Break things** - Comment out lines to understand their purpose
 4. **Combine ideas** - Try mixing concepts from different examples
-5. **Check the console** - Press F12 in your browser to see any error messages
+5. **Check the console** - Press F12 (Mac: ⌥⌘I) in your browser to see any error messages
 
 ## Resources
 

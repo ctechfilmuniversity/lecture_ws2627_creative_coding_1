@@ -7,6 +7,7 @@ has_children: false
 
 # Creative Coding I
 
+Jonathan Ho \| jonathan.g.ho@filmuniversitaet.de  
 Prof. Dr. Lena Gieseke \| l.gieseke@filmuniversitaet.de  
   
 
