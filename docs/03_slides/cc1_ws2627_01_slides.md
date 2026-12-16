@@ -339,7 +339,7 @@ Daniel Shiffman, 2nd edition, 2024
 - Daniel Shiffman (NYU ITP, The Coding Train). The second edition came out in 2024 and uses p5.js.
 - It covers simulating natural systems: randomness, vectors, forces, particles, flocking, cellular automata, up to neural networks.
 - The whole book is free to read online on natureofcode.com, under Creative Commons.
-- Good companion for the Emergence part of today.
+- Good companion for Emergence next session.
 
 Image: https://natureofcode.com/
 
@@ -499,7 +499,7 @@ Reddit, 2017, 2022, 2023
 - 2017: a 1000 x 1000 pixel canvas, 16 colours. Each user could place one pixel, then had to wait 5 to 20 minutes.
 - Over a million people took part in 2017. In 2022 it grew to 2000 x 2000 pixels and 32 colours.
 - Communities formed, made flags and logos, defended them, fought over space. Some used scripts and bots to place pixels.
-- Simple rules, lots of participants, and something nobody planned emerges. That's a good lead into Emergence later today.
+- Simple rules, lots of participants, and something nobody planned emerges. That's a good lead into Emergence next session.
 - Show the 2017 timelapse and ask: what rules produced this?
 
 Image: https://github.com/placeAtlas/atlas-2022 (2022 canvas just before the white-out)
@@ -1141,7 +1141,7 @@ layout: false
 
 .header[Setup | Terminal]
 
-## Five Commands Are Enough for Now
+## Basic Commands
 
 ```bash
 pwd                # where am I?
@@ -1247,7 +1247,7 @@ Everybody knows the "final_final_v3" problem. Version control replaces that with
 
 .header[Setup | Git]
 
-## Three Places Your Files Live
+## Working Directory, Staging, Repository
 
 .center[<img src="../02_scripts/img/github/git_summary.jpg" alt="git_summary" style="width:40%;">]
 
@@ -1277,8 +1277,6 @@ Everybody knows the "final_final_v3" problem. Version control replaces that with
 ---
 
 .header[Setup | Git]
-
-## Honestly...
 
 .center[<img src="../02_scripts/img/github/git_2x.png" alt="git_2x" style="width:30%;">]
 
@@ -1322,7 +1320,7 @@ Students can also apply for the free GitHub Student Developer Pack with their un
 
 .header[Setup | Hands-On]
 
-## Step 2: Tell Git Who You Are
+## Step 2: Configure Git
 
 Check that Git is installed: `git --version`
 
@@ -1478,7 +1476,7 @@ Don't move on until everybody has pushed. Students who are done help their neigh
 
 .header[Setup | Git]
 
-## The Workflow, Every Time
+## Git Workflow
 
 --
 
@@ -1537,7 +1535,7 @@ Don't move on until everybody has pushed. Students who are done help their neigh
 
 .header[Setup | Git]
 
-## When Things Go Wrong
+## Common Errors
 
 | Message | What it means | What to do |
 |---|---|---|
