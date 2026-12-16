@@ -345,7 +345,7 @@ There are two options for starting to work with GitHub
 1. Initialize a local folder as git repository, work and commit to your local repository and [remote add](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/) it to connect it to an online repository on GitHub.com
 2. Clone an existing online repository from GitHub and create a local repository for it. Then start working on those files locally.
 
-**As the repository [`lecture_creative_coding_1`](https://github.com/ctechfilmuniversity/lecture_ws2223_creative_coding_1) for the class already exists on GitHub, we need to use option 2.**
+**As the repository [`lecture_ws2627_creative_coding_1`](https://github.com/ctechfilmuniversity/lecture_ws2627_creative_coding_1) for the class already exists on GitHub, we need to use option 2.**
 
 For now you only need to know how to pull the most recent versions from the online repository into your local repository and how to push files and changes from your local repository into the online repository. 
 
@@ -373,10 +373,10 @@ For now you only need to know how to pull the most recent versions from the onli
 Navigate to the folder where you want to add the git repo to. Execute
 
 ```
-git clone https://github.com/ctechfilmuniversity/lecture_creative_coding_1.git
+git clone https://github.com/ctechfilmuniversity/lecture_ws2627_creative_coding_1.git
 ```
 
-This will create a folder `lecture_creative_coding_1`, which is your already properly initialized git folder.
+This will create a folder `lecture_ws2627_creative_coding_1`, which is your already properly initialized git folder.
 
 ##### Visual Studio Code
 
@@ -401,14 +401,14 @@ Cloning the GitHub repo (assuming that you did the initial git setup in VSCode)
 * Open the command palette `View -> Command Palette...` (best to remember the hotkey for opening the command palette - or tattoo it into you hand, you decide on the better option...)
 * Start typing `Git: Clone`, select that command
     1. This opens a text box which asks for the URL of the online repository you want to clone to your local machine
-    2. Enter `https://github.com/ctechfilmuniversity/lecture_creative_coding_1.git`
+    2. Enter `https://github.com/ctechfilmuniversity/lecture_ws2627_creative_coding_1.git`
     3. VSCode asks you to select the destination folder for the clone; select the `cc1` folder (this folder could actually be anywhere you like)
     4. VSCode asks you (with a textbox in the bottom right corner) whether you want to add the selected folder for the git clone to your workspace folder; this is not necessary if you chose a folder which is already part of the workspace (which `cc1` is), hence decline.
-4. The folder with the github class repository (ws1920_cc1) should be visible and navigable in explorer on the left (you might need to first open the explorer `View -> Explorer`)
+4. The folder with the github class repository (lecture_ws2627_creative_coding_1) should be visible and navigable in explorer on the left (you might need to first open the explorer `View -> Explorer`)
 
 ![vscode_workspace](img/github/vscode_workspace_02.png)
 
-Now you have a fully functional local git repository which is connected to the online repository ws1920_cc1 on GitHub.com.
+Now you have a fully functional local git repository which is connected to the online repository lecture_ws2627_creative_coding_1 on GitHub.com.
 
 There is a whole tab dedicated to working with GitHub in VSCode. You open is with `View -> SCM` (Source Control Management). In that tab, clicking `...` in the top right corner gives access to the available git commands.
 
@@ -418,8 +418,8 @@ There is a whole tab dedicated to working with GitHub in VSCode. You open is wit
 
 ##### Pushing
 
-1. Create in the github folder `lecture_creative_coding_1/03_assignments/` a new folder with your last name, e.g. `lecture_creative_coding_1/03_assignments/gieseke/`. All your assignments go into that folder.
-2. For each assignment you should a folder with the number of that assignments, e.g. `lecture_creative_coding_1/03_assignments/gieseke/01`.
+1. Create in the github folder `lecture_ws2627_creative_coding_1/docs/04_submissions/` a new folder with your last name, e.g. `lecture_ws2627_creative_coding_1/docs/04_submissions/lastname/`. All your assignments go into that folder.
+2. For each assignment you should a folder with the number of that assignments, e.g. `lecture_ws2627_creative_coding_1/docs/04_submissions/lastname/01`.
 3. In that folder add a new test markdown file, e.g. `hello.md` and write some valid markdown in it (feel free to write something interesting).
 2. In the SCM tab that file is now listed under `CHANGES`
 3. Select the file and click on the `+` next to it in order add a snapshot of the file to the stage
@@ -494,7 +494,7 @@ To avoid having ``git log`` cover your entire terminal screen, you can limit the
 
 For each git repo, you should setup a `.gitignore` file locally.
 
-In a `.gitignore` file, saved in your repository (e.g. in `lecture_creative_coding_1`) you can list files and folders that git should always ignore. What to ignore can also be specified with wildcards such as `*.log`.
+In a `.gitignore` file, saved in your repository (e.g. in `lecture_ws2627_creative_coding_1`) you can list files and folders that git should always ignore. What to ignore can also be specified with wildcards such as `*.log`.
 
 For example on a mac, you want to ignore the `.DS_Store` files, which are stored by default in each folder, and add these as `*.DS_Store` to `.gitignore` (the * means those files anywhere).
 

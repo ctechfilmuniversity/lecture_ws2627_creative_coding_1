@@ -293,7 +293,7 @@ Who can explain Git and GitHub?
 
 For this class you will need to know
 
-- how to regularly get the latest version of the course materials on [GitHub](https://github.com/ctechfilmuniversity/lecture_ws2324_creative_coding_1) (there might be updates to already uploaded files), and
+- how to regularly get the latest version of the course materials on [GitHub](https://github.com/ctechfilmuniversity/lecture_ws2627_creative_coding_1) (there might be updates to already uploaded files), and
 - how to upload your homework.
 
 In the very least, you will need a workflow for these two scenarios. Which means that you should have a basic understanding of git and GitHub and you should know
@@ -305,7 +305,7 @@ In the very least, you will need a workflow for these two scenarios. Which means
 
 This means specifically, you need to be able to
 
-- clone the [`lecture_creative_coding_1`](https://github.com/ctechfilmuniversity/lecture_ws2324_creative_coding_1) repo to your computer,
+- clone the [`lecture_ws2627_creative_coding_1`](https://github.com/ctechfilmuniversity/lecture_ws2627_creative_coding_1) repo to your computer,
 - know how to `add` and `commit` files to git locally,
 - know how to `pull` and `push` files from the online GitHub repo.
 

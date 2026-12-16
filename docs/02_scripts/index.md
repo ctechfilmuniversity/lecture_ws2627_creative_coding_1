@@ -18,6 +18,8 @@ In this section you find all scripts for the course.
 * [Chapter 02 - Setup](cc1_ws2627_02_setup_script.md)
 * [Chapter 03 - GitHub](cc1_ws2627_03_github_script.md)
 * [Bonus Material - p5 Course](./p5/index.md)
+* [Chapter 04 - JavaScript](cc1_ws2627_04_javascript_script.md)
+* [Chapter 05 - The Web](cc1_ws2627_05_web_script.md)
 
 
 <!-- 

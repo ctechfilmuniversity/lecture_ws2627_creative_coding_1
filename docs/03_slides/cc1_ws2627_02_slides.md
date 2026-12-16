@@ -1478,7 +1478,7 @@ Due **Tue 12.01.**, end of day
 
 ???
 
-- Live Server is needed for the local web setup on 13.01.
+- Live Server is needed for the local web setup on Thu 17.12.
 
 ---
 
